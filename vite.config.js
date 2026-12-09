@@ -7,7 +7,6 @@ function adminPlugin() {
 }
 
 export default defineConfig({
-  base: '/vishalkalakaar.github.io/',
   plugins: [react(), adminPlugin()],
   build: {
     rollupOptions: {
