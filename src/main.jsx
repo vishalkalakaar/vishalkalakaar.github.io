@@ -14,7 +14,7 @@ async function start() {
   const [{ default: App }, { StudioProvider }] = await Promise.all([import('./App'), import('./context/Studio')])
   createRoot(document.getElementById('root')).render(
   <React.StrictMode>
-    <BrowserRouter>
+    <BrowserRouter basename="/vishalkalakaar.github.io">
       <StudioProvider>
         <App />
       </StudioProvider>
