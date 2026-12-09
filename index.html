@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en" data-mode="dev">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      // Pick the starting palette before first paint (no flash).
+      document.documentElement.dataset.mode = /^\/(art|about|contact)/.test(location.pathname) ? 'art' : 'dev'
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Vishal Shakya — Software Developer &amp; Artist</title>
+    <meta name="description" content="Vishal Shakya builds digital systems and draws human stories. ASP.NET / .NET developer working on FinTech products, and pencil sketch artist." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Vishal Shakya — Software Developer & Artist" />
+    <meta property="og:description" content="I build digital systems. I draw human stories." />
+    <meta property="og:image" content="/og-image.svg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#12224a" />
+    <script type="application/ld+json">
+      { "@context": "https://schema.org", "@type": "Person", "name": "Vishal Shakya", "jobTitle": "Software Developer & Sketch Artist", "sameAs": ["https://www.instagram.com/vishal_kalakaar/"] }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
